@@ -25,7 +25,7 @@ Con systemd, pero sin lo pesado.
 
 ## Rendimiento
 
-- Usa ~320MB de RAM en reposo
+- Usa ~325MB de RAM en reposo
 
 ## Estado del proyecto
 
