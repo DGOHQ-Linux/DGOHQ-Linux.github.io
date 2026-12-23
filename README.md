@@ -7,7 +7,7 @@ DGOHQ Linux es una distribución Linux ligera, basada en **Debian 13.8.0 netinst
 ## ¿Qué es DGOHQ Linux?
 
 Es una distro ligera al estilo antiX, pero pensada para gaming.
-Muy liviana, rápida, y que corre hasta en computadoras viejas y en emuladores.
+Muy liviana, rápida
 
 ## ¿En qué es diferente de antiX?
 
@@ -26,7 +26,6 @@ Con systemd, pero sin lo pesado.
 ## Rendimiento
 
 - Usa ~320MB de RAM en reposo
-- Ideal para PCs viejas, netbooks y Limbo x86 PC Emulator en Android
 
 ## Estado del proyecto
 
@@ -40,4 +39,6 @@ https://dgohq-linux.github.io/
 
 ## Creador
 
-Proyecto de DGOHQ-Linux, hecho desde Honduras.
+https://www.tiktok.com/@josue.flores13_xd?_r=1&_t=ZS-9CSqbctoDAq
+Proyecto de DGOHQ-Linux, hecho desde Honduras
+
