@@ -19,7 +19,7 @@ Con systemd, pero sin lo pesado.
 
 ## Escritorio
 
-- IceWM
+- IceWM y SpaceFM
 - xterm como terminal
 - Interfaz simple, sin efectos pesados
 
