@@ -40,5 +40,6 @@ https://dgohq-linux.github.io/
 ## Creador
 
 https://www.tiktok.com/@josue.flores13_xd?_r=1&_t=ZS-9CSqbctoDAq
+
 Proyecto de DGOHQ-Linux, hecho desde Honduras
 
