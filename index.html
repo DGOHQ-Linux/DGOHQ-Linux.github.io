@@ -1,41 +1,196 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <link rel="icon" href="Logo.png" type="image/png">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="DGOHQ Linux: distribución ligera basada en Debian 13.8.0 con IceWM, SpaceFM, systemd y soporte planeado para Steam, GE-Proton y WineHQ.">
-  <title>DGOHQ-Linux</title>
+  <link rel="icon" href="Logo.png" type="image/png">
+  <title>DGOHQ Linux — Distribución ligera basada en Debian para gaming</title>
+  <meta name="description" content="DGOHQ Linux: Debian, Gaming, Optimizado y WineHQ. Distribución ligera basada en Debian 13.8.0 con systemd, IceWM, SpaceFM, Steam y GE-Proton. Solo 318 MB de RAM en reposo.">
+  <link rel="canonical" href="https://dgohq-linux.github.io/">
+  <meta property="og:title" content="DGOHQ Linux">
+  <meta property="og:description" content="Distribución ligera basada en Debian 13.8.0 enfocada en videojuegos con WineHQ, Steam y GE-Proton.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://dgohq-linux.github.io/">
   <style>
+    :root {
+      --bg: #0f141b;
+      --card: #171f2a;
+      --border: #263244;
+      --text: #e6edf3;
+      --muted: #9fb0c3;
+      --accent: #4ade80;
+      --green: #4ade80;
+    }
+    * { box-sizing: border-box; }
     body {
-      background: black;
-      color: #00ff00;
-      font-family: monospace;
-      padding: 20px;
-      line-height: 1.5;
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 840px;
+      margin: 0 auto;
+      padding: 2.5rem 1.25rem 4rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.7rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      border: 1px solid var(--accent);
+      color: var(--accent);
+      margin-bottom: 0.75rem;
     }
     h1 {
-      color: white;
+      font-size: clamp(2rem, 5vw, 2.75rem);
+      margin: 0 0 0.5rem;
+    }
+    h2 {
+      margin: 2.25rem 0 0.75rem;
+      font-size: 1.35rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+    }
+    p { color: var(--muted); margin: 0 0 1rem; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin: 1.25rem 0 0.5rem;
+    }
+    .btn {
+      display: inline-block;
+      padding: 0.6rem 1rem;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    .btn-disabled {
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #08121c;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 0.9rem;
+      margin-top: 1rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+    .card strong {
+      display: block;
+      margin-bottom: 0.25rem;
+      color: var(--text);
+    }
+    .big-number {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--green);
+      display: block;
+    }
+    ul.roadmap {
+      list-style: none;
+      padding: 0;
+      margin: 0.75rem 0 0;
+    }
+    ul.roadmap li {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.65rem 0.9rem;
+      margin-bottom: 0.5rem;
+    }
+    footer {
+      margin-top: 3rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
     }
   </style>
 </head>
 <body>
-  <p>Bienvenido a la página oficial de DGOHQ Linux</p>
-  <h1>DGOHQ Linux</h1>
-  <p>Basada en Debian 13.8.0 netinst.iso</p>
-  <p>Como antiX Linux, pero pensada para gaming y con systemd incluido.</p>
-  <p>Estado: No disponible por ahora :(</p>
+  <main>
+    <header>
+      <span class="badge">En desarrollo · Sin ISO pública aún</span>
+      <h1>DGOHQ Linux</h1>
+      <p><strong>D</strong>ebian, <strong>G</strong>aming, <strong>O</strong>ptimizado y Wine<strong>HQ</strong>. Una distribución ligera pensada para aprovechar al máximo los recursos del equipo.</p>
+      <div class="actions">
+        <span class="btn btn-disabled" aria-disabled="true">Descargar ISO (próximamente)</span>
+        <a class="btn btn-primary" href="https://github.com/DGOHQ-Linux/DGOHQ-Linux.github.io">Ver repositorio en GitHub</a>
+      </div>
+    </header>
+<section>
+  <h2>Rendimiento real</h2>
+  <div class="grid">
+    <div class="card">
+      <span class="big-number">318-321 MiB</span>
+      <strong>RAM en reposo</strong>
+     <span>Medido con free -h en Limbo x86, sin ninguna aplicación abierta. 10x más ligero que Windows 11.</span>
+    </div>
+    <div class="card">
+      <span class="big-number">512 MB</span>
+      <strong>Para escritorio</strong>
+      <span>Suficiente para arrancar. Te sobran ~190 MB para abrir un programa.</span>
+    </div>
+    <div class="card">
+      <span class="big-number">2 GB</span>
+      <strong>Recomendado para gaming</strong>
+      <span>Para Steam + WineHQ + GE-Proton sin tirones.</span>
+    </div>
+  </div>
+</section>
+    <section>
+      <h2>Ficha técnica</h2>
+      <div class="grid">
+        <div class="card">
+          <strong>Base del sistema</strong>
+          <span>Debian 13.8.0 Trixie (<code>amd64-netinst.iso</code>)</span>
+        </div>
+        <div class="card">
+          <strong>Inicio y servicios</strong>
+          <span><code>systemd</code> para compatibilidad con herramientas actuales</span>
+        </div>
+        <div class="card">
+          <strong>Escritorio ligero</strong>
+          <span>IceWM + SpaceFM + LightDM + terminal st</span>
+        </div>
+        <div class="card">
+          <strong>Compatibilidad de juegos</strong>
+          <span>WineHQ, Steam y GE-Proton</span>
+        </div>
+      </div>
+    </section>
 
-  <p>
-    D = Debian<br>
-    G = Gaming<br>
-    O = Optimizado<br>
-    HQ = WineHQ
-  </p>
+    <section>
+      <h2>Estado del desarrollo</h2>
+      <ul class="roadmap">
+        <li>[✓] Base mínima con Debian 13.8.0 y <code>systemd</code></li>
+        <li>[✓] Entorno gráfico ligero con IceWM, LightDM y <code>st</code></li>
+        <li>[✓] Probado en Limbo x86 PC Emulator - 320 MiB en reposo</li>
+        <li>[⏳] Generar ISO con Refracta Snapshot (initramfs gzip)</li>
+      </ul>
+    </section>
 
-  <h1>Información</h1>
-  <p>
-    Esta distro está basada en Debian con escritorio IceWM y SpaceFM. Originalmente iba a estar basada en antiX Linux, pero se cambió a Debian porque antiX no utiliza systemd y se busca correr aplicaciones y juegos de Windows con WineHQ. Incluirá Steam, GE-Proton y WineHQ. Es una instalación limpia sin aplicaciones extra de Debian para dejar más recursos libres al jugar o ejecutar programas pesados.
-  </p>
+   <footer>
+  DGOHQ Linux · Hecho en Honduras por Josué Flores · Sitio oficial alojado en GitHub Pages.<br>
+  <a href="https://www.tiktok.com/@josue.flores13_xd" style="color: var(--accent);">TikTok del creador</a> · 
+  <a href="https://www.tiktok.com/@dgohq.linux" style="color: var(--accent);">TikTok de DGOHQ Linux</a>
+</footer>
+  </main>
 </body>
 </html>
