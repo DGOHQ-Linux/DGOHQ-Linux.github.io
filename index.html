@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="icon" href="Logo.png" type="image/png">
   <title>DGOHQ Linux — Distribución ligera basada en Debian para gaming</title>
-  <meta name="description" content="DGOHQ Linux: Debian, Gaming, Optimizado y WineHQ. Distribución ligera basada en Debian 13.8.0 con systemd, IceWM, SpaceFM, Steam y GE-Proton. Solo 318 MB de RAM en reposo.">
+  <meta name="description" content="DGOHQ Linux: Debian, Gaming, Optimizado y WineHQ. Distribución ligera basada en Debian 13.8.0 con systemd, IceWM, SpaceFM, Steam y GE-Proton. Solo ~342 MiB de RAM en reposo.">
   <link rel="canonical" href="https://dgohq-linux.github.io/">
   <meta property="og:title" content="DGOHQ Linux">
   <meta property="og:description" content="Distribución ligera basada en Debian 13.8.0 enfocada en videojuegos con WineHQ, Steam y GE-Proton.">
@@ -137,14 +137,14 @@
   <h2>Rendimiento real</h2>
   <div class="grid">
     <div class="card">
-      <span class="big-number">318-321 MiB</span>
+      <span class="big-number">342-347 MiB</span>
       <strong>RAM en reposo</strong>
-      <span>Medido con free -h en Limbo x86, sin ninguna aplicación abierta. 10x más ligero que Windows 11.</span>
+      <span>Medido con free -h en Limbo x86, sin ninguna aplicación abierta. Se restó el consumo de la terminal st (~5-10 MiB). 10x más ligero que Windows 11.</span>
     </div>
     <div class="card">
       <span class="big-number">512 MB</span>
       <strong>Para escritorio</strong>
-      <span>Suficiente para arrancar. Te sobran ~190 MB para abrir un programa.</span>
+      <span>Suficiente para arrancar. Te sobran ~165 MB para abrir un programa.</span>
     </div>
     <div class="card">
       <span class="big-number">2 GB</span>
@@ -195,7 +195,7 @@
       <ul class="roadmap">
         <li>[✓] Base mínima con Debian 13.8.0 y <code>systemd</code></li>
         <li>[✓] Entorno gráfico ligero con IceWM, LightDM y <code>st</code></li>
-        <li>[✓] Probado en Limbo x86 PC Emulator - 320 MiB en reposo</li>
+        <li>[✓] Probado en Limbo x86 PC Emulator - 342 MiB en reposo</li>
         <li>[⏳] Generar ISO con Refracta Snapshot (initramfs gzip)</li>
       </ul>
     </section>
